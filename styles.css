@@ -1,0 +1,72 @@
+
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: space-around;
+  background-color: #f5f5f5;
+  margin: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+  color: #333;
+}
+
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: white;
+}
+
+section {
+  padding: 40px 20px;
+  border-bottom: 1px solid #eee;
+}
+
+h1, h2 {
+  margin-bottom: 20px;
+}
+
+a {
+  text-decoration: none;
+  color: #2575fc;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+
+.home-section {
+  background-color: #f0f8ff;
+}
+
+.about-section {
+  background-color: #fff8dc;
+}
+
+.work-section {
+  background-color: #f5f5dc;
+}
+
+.resume-section {
+  background-color: #e6e6fa;
+}
+
+.contact-section {
+  background-color: #ffe4e1;
+}
